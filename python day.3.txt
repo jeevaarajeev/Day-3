@@ -1,0 +1,61 @@
+1.
+def palin(a):
+    if int(str(a)[::-1])==a:
+        print("it is palindrome")
+    else:
+        print("it is not palindrome")
+palin(515)    
+
+o/p:
+it is a palindrome
+
+
+2.
+text="python"
+count=0
+for char in text.lower():
+    if char in "aeiou":
+        count+=1
+print(count)
+
+o/p:
+1
+
+
+3.
+def string(s):
+    return s[::-1]
+text="hello"
+print(string(text))
+
+
+o/p
+olleh
+
+
+4.
+def is_prime(n):
+    if n<=1:
+     return "Not Prime"
+    for i in range(2,n):
+       if n%i==0:
+         return "Not Prime"
+       return "Prime"
+num=15
+print(is_prime(num))
+
+o/p:
+Prime
+
+
+5.
+def check_divisible(n):
+    if n%3==0 and n%8==0:
+        return "Devisible by 3 and 8"
+    else:
+        return "Not divisible by 3 and 8"
+num=24
+print(check_divisible(num))
+
+o/p:
+Devisible by 3 and 8
